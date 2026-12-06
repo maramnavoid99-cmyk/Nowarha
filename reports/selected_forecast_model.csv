@@ -1,0 +1,2 @@
+﻿forecast_month,selected_model,total_forecast_kwh,average_per_house_kwh,number_of_houses,number_of_devices,data_source
+2026-12,Last-Month Naive Forecast,383549.29000000004,383.54929000000004,1000,10,Synthetic historical data
